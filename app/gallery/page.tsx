@@ -22,7 +22,7 @@ const galleryItems = [
   {
     id: 1,
     src: "https://images.unsplash.com/photo-1580355275559-10c832e123f1?q=80&w=1470",
-    title: "Японский храм",
+    title: "Японский храм ⛩️",
     location: "Традиционная архитектура",
     category: "Архитектура",
     height: "h-[500px]",
